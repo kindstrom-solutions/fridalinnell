@@ -5,7 +5,7 @@
       <img
         alt=""
         style="display: block; width: 100%; height: 100%; object-position: 46.91% 0%; object-fit: cover;"
-        src="/23.jpg">
+        src="/sexy_crop.jpg">
     </div>
     <div class="text-section">
       <h3>skådespelerska / sångerska / musikalartist</h3>
@@ -22,7 +22,6 @@
         </div>
         <nuxt-link to="/om-mig" class="box-button">Om mig</nuxt-link>
       </div>
-      <p style="position: absolute; bottom: 10px; right: 16px; color: #fff;">Foto POINT OF YOU</p>
     </div>
     <div class="quote-section">
       <h2>“I Frida Linnell bor en framtida musikalstjärna helt klart”</h2>
@@ -53,7 +52,7 @@ export default {}
 }
 
 .info-section {
-  background-image: url('/20(1).jpg');
+  background-image: url('/gurlll_liggande.png');
   background-size: cover;
   background-position: 82.91% 0%;
   padding: 8vw 6vw 4vw 6vw;
@@ -63,7 +62,7 @@ export default {}
   }
 
   @media screen and (min-width: 1400px) {
-    padding: 5vw 60% 4vw 6vw;
+    padding: 5vw 6vw 4vw 60%;
   }
 
   .info-box {
@@ -115,7 +114,7 @@ export default {}
 }
 
 .quote-section {
-  background-color: #faf1dd;
+  background-color: #fff;
   display: flex;
   flex-direction: column;
   padding: 5vmax calc(20vw + 1rem);

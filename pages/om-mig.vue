@@ -9,12 +9,11 @@
       <img
         alt=""
         style="width: 100%; height: 100%; object-position: 47.996% 0; object-fit: cover;"
-        src="/15.jpg">
+        src="/fnitter_liggande.png">
     </div>
     <div class="about-section">
       <div class="photo">
-        <img src="/6.jpg">
-        <p>Foto POINT OF YOU</p>
+        <img src="/smoldering.jpg">
       </div>
       <div class="about-text">
         <p>
@@ -100,7 +99,7 @@ export default {
 }
 
 .about-section {
-  background-color: #faf1dd;
+  background-color: #fff;
   padding: 70px 6vw;
   display: grid;
   grid-template-columns: 1fr;

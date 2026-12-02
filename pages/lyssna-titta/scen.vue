@@ -164,7 +164,7 @@ export default {
 }
 
 .spotify-grid {
-  background-color: #faf1dd;
+  background-color: #fff;
   display: grid;
   grid-template-columns: 1fr;
   column-gap: 2vw;

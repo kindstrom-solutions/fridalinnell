@@ -16,9 +16,8 @@
           <br>
         </p>
       </div>
-      <img src="/31.jpg"/>
+      <img src="/smaizy.jpg"/>
       <p></p>
-      <p>Foto POINT OF YOU</p>
     </div>
   </div>
 </template>

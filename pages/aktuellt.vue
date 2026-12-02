@@ -2,7 +2,7 @@
   <div class="container">
     <!-- <h1 class="page-header">Scen</h1> -->
 
-    <div class="y2b-grid" style="margin-top: 8rem; background-color: #faf1dd">
+    <div class="y2b-grid" style="margin-top: 8rem; background-color: #fff">
   <div class="text-box">
     <div class="image" style="background-color: #fff">
       <img
@@ -33,7 +33,7 @@
   </div>
 </div>
 
-    <div class="y2b-grid" style="background-color: #faf1dd">
+    <div class="y2b-grid" style="background-color: #fff">
       <div class="text-box">
         <div class="image" style="background-color: #fff">
           <img
@@ -62,7 +62,7 @@
       </div>
     </div>
 
-    <div class="y2b-grid" style="background-color: #faf1dd">
+    <div class="y2b-grid" style="background-color: #fff">
       <div class="text-box">
         <div class="image" style="background-color: #fff">
           <img
@@ -91,7 +91,7 @@
       </div>
     </div>
 
-    <div class="y2b-grid" style="background-color: #faf1dd">
+    <div class="y2b-grid" style="background-color: #fff">
       <div class="text-box">
         <div class="image" style="background-color: #fff">
           <img
@@ -119,7 +119,7 @@
         </div>
       </div>
     </div>
-    <div class="y2b-grid" style="background-color: #faf1dd">
+    <div class="y2b-grid" style="background-color: #fff">
       <div class="text-box">
         <div class="image" style="background-color: #fff">
           <img

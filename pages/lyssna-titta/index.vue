@@ -326,7 +326,7 @@ export default {
 }
 
 .image-gallery {
-  background-color: #faf1dd;
+  background-color: #fff;
   padding: 5vmax 6vw 60px 6vw;
   display: grid;
   grid-template-columns: 1fr;

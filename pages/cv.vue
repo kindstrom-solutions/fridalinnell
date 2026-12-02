@@ -12,7 +12,7 @@
               object-position: 49% 0%;
               object-fit: cover;
             "
-            src="/16.jpg"
+            src="/gylli.jpg"
           />
         </div>
         <div class="image">
@@ -24,11 +24,10 @@
               object-position: 46% 19.9565%;
               object-fit: cover;
             "
-            src="/22.jpg"
+            src="/snazzy.jpg"
           />
         </div>
       </div>
-      <p>Foto POINT OF YOU</p>
       <h1 class="page-header">CV</h1>
     </div>
 
@@ -48,7 +47,7 @@
     </div>
 
     <!-- Utbildning section (kept as text) -->
-    <div class="other-section" style="background-color: #faf1dd">
+    <div class="other-section" style="background-color: #fff">
       <h4>Utbildning</h4>
       <p>
         Konstnärlig kandidatutbildning i musikal Högskolan för Scen och Musik,
@@ -196,7 +195,7 @@
     </div>
 
     <!-- FORTBILDNING (kept as text) -->
-    <div class="other-section" style="background-color: #faf1dd">
+    <div class="other-section" style="background-color: #fff">
       <h4>Fortbildning</h4>
       <p>
         Arbeta med regissörer - Helena Sandström Cruz & Martin Rosengardten,
