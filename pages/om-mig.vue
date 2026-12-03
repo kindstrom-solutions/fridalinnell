@@ -7,9 +7,9 @@
         Om mig
       </div>
       <img
-        alt=""
-        style="width: 100%; height: 100%; object-position: 47.996% 0; object-fit: cover;"
-        src="/fnitter_liggande.png">
+          alt=""
+          class="hero-img"
+          src="/fnitter_liggande.png">
     </div>
     <div class="about-section">
       <div class="photo">
@@ -76,7 +76,18 @@ export default {
 <style lang="scss" scoped>
 .big-image {
   height: 100vh;
+  
+  
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% 0;   // mobile: adjust until she's centered
 
+  @media screen and (min-width: 800px) {
+    object-position: 47.996% 0;   // desktop: as before
+  }
+}
   .overlay {
     position: absolute;
     width: 100%;

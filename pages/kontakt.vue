@@ -16,7 +16,7 @@
           <br>
         </p>
       </div>
-      <img src="/smaizy.jpg"/>
+      <img src="/gylli.jpg"/>
       <p></p>
     </div>
   </div>

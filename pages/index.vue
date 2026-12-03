@@ -54,11 +54,19 @@ export default {}
 .info-section {
   background-image: url('/gurlll_liggande.png');
   background-size: cover;
-  background-position: 82.91% 0%;
-  padding: 8vw 6vw 4vw 6vw;
+  background-position: 5% 0%;
+  padding: 65vh 6vw 4vw 6vw;
+
+
+  @media screen and (min-width: 800px) {
+    display: block;            // desktop: as before
+    padding: 5vw 10vw 4vw 10vw;
+    background-position: 82.91% 0%;
+  }
 
   @media screen and (min-width: 800px) {
     padding: 5vw 10vw 4vw 10vw;
+    background-position: 82.91% 0%;   // desktop: as before
   }
 
   @media screen and (min-width: 1400px) {

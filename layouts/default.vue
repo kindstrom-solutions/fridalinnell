@@ -44,16 +44,19 @@ export default {
   },
   computed: {
     textColor() {
-      if (this.overlayVisible) {
-        return 'black-text'
-      }
-      const route = this.$route.name
-      if (route === 'aktuellt' || route === 'cv' || route === 'kontakt' || route === 'lyssna-titta-film' ||  route === 'lyssna-titta-scen' || route === 'index') {
-        return 'black-text'
-      } else {
-        return ''
-      }
-    }
+  if (this.overlayVisible) {
+    return 'black-text'
+  }
+  const route = this.$route.name
+  if (route === 'index') {
+    return 'black-text-desktop'
+  }
+  if (route === 'aktuellt' || route === 'cv' || route === 'kontakt' || route === 'lyssna-titta-film' || route === 'lyssna-titta-scen') {
+    return 'black-text'
+  } else {
+    return ''
+  }
+}
   },
   watch:{
     $route (to, from){
@@ -179,6 +182,14 @@ header {
   }
 }
 
+.black-text-desktop {
+  @media screen and (min-width: 800px) {
+    * {
+      color: #000 !important;
+    }
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -195,7 +206,7 @@ header {
   z-index: 10; /* Sit on top */
   left: 0;
   top: 0;
-  background-color: #faf1dd;
+  background-color: #fff;
   overflow-x: hidden; /* Disable horizontal scroll */
   transition: 0.5s; /* 0.5 second transition effect to slide in or slide down the overlay (height or width, depending on reveal) */
   font-family: 'Source Sans Pro', sans-serif;

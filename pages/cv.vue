@@ -12,7 +12,7 @@
               object-position: 49% 0%;
               object-fit: cover;
             "
-            src="/gylli.jpg"
+            src="/smaizy.jpg"
           />
         </div>
         <div class="image">
@@ -28,6 +28,7 @@
           />
         </div>
       </div>
+      <p></p>
       <h1 class="page-header">CV</h1>
     </div>
 
